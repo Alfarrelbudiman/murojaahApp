@@ -1,0 +1,162 @@
+/* === General Reset & Font === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d7f8e4, #a8e6cf);
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === Card Container === */
+.tracker-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tracker-card {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tracker-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* === Title === */
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #145a32;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* === Input Section === */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #1e8449;
+  background: #f9f9f9;
+  color: #145a32;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-group input::placeholder {
+  color: #7f8c8d;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #27ae60;
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(46, 204, 113, 0.5);
+}
+
+/* === Add Button === */
+.add-btn {
+  background: linear-gradient(135deg, #27ae60, #1e8449);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  letter-spacing: 0.5px;
+}
+
+.add-btn:hover {
+  background: linear-gradient(135deg, #229954, #196f3d);
+  transform: scale(1.02);
+}
+
+/* === Target List === */
+.target-list {
+  list-style: none;
+  margin-top: 1.8rem;
+  padding: 0;
+}
+
+.target-list li {
+  background: rgba(255, 255, 255, 0.7);
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #145a32;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.target-list li:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: scale(1.01);
+}
+
+/* === Completed Item === */
+.target-list li.completed {
+  text-decoration: line-through;
+  background: rgba(231, 248, 235, 0.9);
+  color: #7dcea0;
+}
+
+/* === Delete Button === */
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* === Animation for List === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.target-list li {
+  animation: fadeIn 0.3s ease-in-out;
+}
